@@ -1,25 +1,13 @@
-- repo: nix_stable_25_05
-  srcname: dstp
-  visiblename: dstp
+- repo: slackbuilds
+  srcname: network/dstp
+  visiblename: network/dstp
   version: 0.4.23
   origversion: null
   status: newest
-  summary: Run common networking tests against your site
   maintainers:
-    - jl@lafuente.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: dstp
-  visiblename: dstp
-  version: 0.4.0
-  origversion: null
-  status: outdated
-  summary: Run common networking tests against your site
-  maintainers:
-    - jl@lafuente.me
-  licenses:
-    - MIT
+    - rizitis@gmail.com
+  categories:
+    - network
 - repo: aur
   srcname: dstp
   binname: dstp
@@ -58,12 +46,34 @@
   origversion: null
   status: rolling
   summary: Run common networking tests against your site
+- repo: nix_stable_24_05
+  srcname: dstp
+  visiblename: dstp
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: Run common networking tests against your site
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: dstp
   visiblename: dstp
   version: 0.4.0
   origversion: null
   status: outdated
+  summary: Run common networking tests against your site
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: dstp
+  visiblename: dstp
+  version: 0.4.23
+  origversion: null
+  status: newest
   summary: Run common networking tests against your site
   maintainers:
     - jl@lafuente.me
@@ -91,6 +101,17 @@
     - jl@lafuente.me
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: dstp
+  visiblename: dstp
+  version: 0.4.23
+  origversion: null
+  status: newest
+  summary: Run common networking tests against your site
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: dstp
   visiblename: dstp
@@ -102,13 +123,3 @@
     - jl@lafuente.me
   licenses:
     - MIT
-- repo: slackbuilds
-  srcname: network/dstp
-  visiblename: network/dstp
-  version: 0.4.23
-  origversion: null
-  status: newest
-  maintainers:
-    - rizitis@gmail.com
-  categories:
-    - network
