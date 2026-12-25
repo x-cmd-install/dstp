@@ -1,14 +1,3 @@
-- repo: nix_stable_24_05
-  srcname: dstp
-  visiblename: dstp
-  version: 0.4.0
-  origversion: null
-  status: outdated
-  summary: Run common networking tests against your site
-  maintainers:
-    - jl@lafuente.me
-  licenses:
-    - MIT
 - repo: aur
   srcname: dstp
   binname: dstp
@@ -47,6 +36,17 @@
   origversion: null
   status: rolling
   summary: Run common networking tests against your site
+- repo: nix_stable_24_05
+  srcname: dstp
+  visiblename: dstp
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: Run common networking tests against your site
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: dstp
   visiblename: dstp
